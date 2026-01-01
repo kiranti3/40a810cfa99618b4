@@ -1,0 +1,400 @@
+[Script Info]
+Title: English (US)
+Original Script: kadokawapictures  [http://www.crunchyroll.com/user/kadokawapictures]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Default-Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: DefaultLow,Trebuchet MS,24,&H00FFFFFF,&H0000FFFF,&H00000000,&H7F404040,-1,0,0,0,100,100,0,0,1,2,1,2,0020,0020,0010,0
+Style: Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Italics-Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Flashback_Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Narration,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000050,&H00000050,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Flashback - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Flashback_Italics - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Show Title,Times New Roman,25,&H00000000,&H0000FFFF,&HFFFFFFFF,&H00EFE8D1,-1,0,0,0,100,100,0,0,1,0,0,5,0020,0035,0030,0
+Style: Ep Title,Georgia,18,&H14EEFDFF,&H008B3081,&H287688B3,&H8D2552C4,-1,0,0,0,95,100,0,0,1,1,1,2,0020,0290,0019,0
+Style: Eyecatch-No,Times New Roman,26,&H0004141A,&H008B3081,&H00C0D1D5,&H20000000,-1,0,0,0,95,100,0,0,1,2,0,8,0030,0030,0030,0
+Style: Eyecatch-small,Times New Roman,18,&H0004141A,&H008B3081,&H00C0D1D5,&H20000000,0,0,0,0,95,100,0,0,1,2,0,2,0030,0030,0030,0
+Style: White-Standard,Arial,25,&H00FFFFFF,&H0000FFFF,&H30000000,&H79000000,-1,0,0,0,100,100,0,0,1,1,1,2,0020,0020,0070,0
+Style: Black-Standard,Arial,15,&H00000000,&H0000FFFF,&HADDFECE6,&H9A000000,0,0,0,0,100,100,0,0,1,0,0,8,0020,0020,0020,0
+Style: Generic,Arial,24,&H14000000,&H008B3081,&H28FFFFFF,&H20000000,-1,0,0,0,100,100,1,0,1,2,0,8,0020,0020,0115,0
+Style: OS,Arial,18,&H00FFFFFF,&H0000FFFF,&H00000000,&H7F404040,-1,0,0,0,100,100,0,0,1,2,1,8,0001,0001,0015,0
+Style: Poetry,Georgia,30,&H00313023,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,3,0030,0030,0030,1
+Style: Menu-7-BOX,Times New Roman,12,&H00292A26,&H0000FFFF,&H00FFFFFF,&H7FFFFFFF,-1,0,0,0,100,110,0,0,3,0,0,7,0024,0020,0020,0
+Style: Menu-7-words-white,Arial,14,&H00F8F1F2,&H0000FFFF,&H2B382F1E,&H7F404040,-1,0,0,0,95,120,0,0,1,0,0,7,0030,0030,0030,0
+Style: Menu-7-words-red,Arial,14,&H003324BA,&H0000FFFF,&H2B382F1E,&H7F404040,-1,0,0,0,95,120,0,0,1,0,0,7,0030,0030,0030,0
+Style: Menu-8-words-white,Arial,14,&H00F8F1F2,&H0000FFFF,&H2B382F1E,&H7F404040,-1,0,0,0,95,120,0,0,1,0,0,8,0030,0030,0030,0
+Style: Menu-9-words-white,Arial,14,&H00F8F1F2,&H0000FFFF,&H2B382F1E,&H7F404040,-1,0,0,0,95,120,0,0,1,0,0,9,0030,0030,0030,0
+Style: Menu-1-BOX,Times New Roman,12,&H2C382F1E,&H0000FFFF,&H2B382F1E,&H7F404040,-1,0,0,0,100,110,0,0,3,4,0,1,0020,0020,0060,0
+Style: Location-boxed,Arial,14,&H0074D8F5,&H0000FFFF,&H002A2255,&H7F404040,-1,0,0,0,95,120,0,0,3,2,0,8,0030,0030,0030,0
+Style: Location,Arial,14,&H0074D8F5,&H0000FFFF,&H002A2255,&H7F404040,-1,0,0,0,95,120,0,0,1,0,0,8,0030,0030,0030,0
+Style: River,Georgia,30,&H184C4D46,&H000000FF,&H1B8B9493,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,9,0030,0030,0030,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:05.79,0:00:07.65,Default,NIR,0000,0000,0000,,Wow!
+Dialogue: 0,0:00:07.65,0:00:10.16,Default,NIR,0000,0000,0000,,I've never seen it from so close before!
+Dialogue: 0,0:00:10.47,0:00:13.36,Default,SENSEI,0000,0000,0000,,It's overflowing with vitality.
+Dialogue: 0,0:00:13.69,0:00:16.31,Default,NIR,0000,0000,0000,,Do you have to make that face \Nwhen you look at it, Sensei?
+Dialogue: 0,0:00:16.58,0:00:19.55,Default,TAMA,0000,0000,0000,,This is the largest tree \Nin all of Zauberberg,
+Dialogue: 0,0:00:19.55,0:00:22.03,Default,TAMA,0000,0000,0000,,Grün's famous World Tree!
+Dialogue: 0,0:00:22.31,0:00:25.51,Default,ANNETTE,0000,0000,0000,,No matter how many times I visit, \Nit always cleanses the spirit.
+Dialogue: 0,0:00:25.51,0:00:28.26,Default,TAMA,0000,0000,0000,,I know, right?
+Dialogue: 0,0:00:28.26,0:00:31.20,Default,NIR,0000,0000,0000,,We're not impressed by you, Tama.
+Dialogue: 0,0:00:31.20,0:00:32.72,Default,TAMA,0000,0000,0000,,Wanna say that again, Nir?!
+Dialogue: 0,0:00:33.30,0:00:37.92,Default,ANNETTE,0000,0000,0000,,This World Tree is said to be a holy \Ntree that watches over Zauberberg.
+Dialogue: 0,0:00:37.92,0:00:41.83,Default,ANNETTE,0000,0000,0000,,It grants its protection to \Neveryone who visits it.
+Dialogue: 0,0:00:42.40,0:00:44.85,Default,TAMA,0000,0000,0000,,Hey, let me do the explaining...
+Dialogue: 0,0:00:44.85,0:00:48.47,Default,ANNETTE,0000,0000,0000,,At its foot is the quiet town of Toneriko,
+Dialogue: 0,0:00:47.51,0:00:51.38,Default-Top,TAMA,0000,0000,0000,,Hey. Hey. Hey.
+Dialogue: 0,0:00:48.47,0:00:52.45,Default,ANNETTE,0000,0000,0000,,where the people live simple \Nlives alongside nature.
+Dialogue: 0,0:00:52.45,0:00:56.31,Default,ANNETTE,0000,0000,0000,,Shall we stop by to pray \Nfor safe travels, as well?
+Dialogue: 0,0:00:58.65,0:01:02.34,Default,SENSEI,0000,0000,0000,,Now, now. Hurry up and drag my coffin.
+Dialogue: 0,0:01:02.95,0:01:05.96,Show Title,SIGN,0000,0000,0000,,[ No Longer Allowed               in {\c&H0000E5&}Another{\c&H000000&} World ]
+Dialogue: 0,0:01:10.92,0:01:12.84,Menu-7-BOX,SIGN,0000,0000,0000,,{\bord0\p1\fad(200,1)\pos(196,192)}m 0 0 l 250 0 250 38 0 38
+Dialogue: 0,0:01:10.92,0:01:12.84,Menu-7-words-white,SIGN,0000,0000,0000,,{\fad(200,1)\pos(203,195)}Welcome to Toneriko, the town that loves \Nthe World Tree and Nature.
+Dialogue: 0,0:01:18.95,0:01:21.71,Default,NIR,0000,0000,0000,,That's the Other Worlders' \Nlanguage. What does it say?
+Dialogue: 0,0:01:23.71,0:01:26.14,Default,DEGENERATE A,0000,0000,0000,,Damn it! I lost all my money!
+Dialogue: 0,0:01:27.69,0:01:30.03,Default,SENSEI,0000,0000,0000,,It looks like a gambling hall.
+Dialogue: 0,0:01:30.03,0:01:35.05,Default,NIR,0000,0000,0000,,In a quiet town where people live \Nsimple lives alongside nature, huh?
+Dialogue: 0,0:01:37.91,0:01:39.27,Default,THUG C,0000,0000,0000,,He freaking stabbed him!
+Dialogue: 0,0:01:39.27,0:01:40.75,Default,THUG D,0000,0000,0000,,That's it! Stab him more!
+Dialogue: 0,0:01:40.75,0:01:42.24,Default,TAMA,0000,0000,0000,,There must be some mistake.
+Dialogue: 0,0:01:42.51,0:01:45.32,Default,SENSEI,0000,0000,0000,,Water conforms to the shape of the vessel.
+Dialogue: 0,0:01:45.32,0:01:49.30,Default,SENSEI,0000,0000,0000,,This must be the reality \Nthis town has chosen.
+Dialogue: 0,0:01:53.34,0:01:55.59,Generic,SIGN,0000,0000,0000,,{\fs12\fad(350,1)\pos(490,166)\3c&HD0D9EE&\3a&H00&}For Commercial Use\N{\fs18}Calmotin    Sedative
+Dialogue: 0,0:01:55.93,0:02:01.48,Default,SENSEI,0000,0000,0000,,By the way, are there any trees suitable \Nfor hanging oneself around here?
+Dialogue: 0,0:02:01.48,0:02:03.61,Default,NIR,0000,0000,0000,,Huh? What's gotten into you?
+Dialogue: 0,0:02:03.61,0:02:06.83,Default,ANNETTE,0000,0000,0000,,For now, let's go talk to the mayor.
+Dialogue: 0,0:02:08.02,0:02:10.49,Default,NIR,0000,0000,0000,,Come on. Let's go, Sensei.
+Dialogue: 0,0:02:10.49,0:02:13.65,Default,NIR,0000,0000,0000,,Don't eat pebbles off the ground.
+Dialogue: 0,0:02:14.98,0:02:18.10,Default,ANNETTE,0000,0000,0000,,Mr. Mayor, what's going on here?
+Dialogue: 0,0:02:18.49,0:02:20.89,Default,ANNETTE,0000,0000,0000,,What happened to the town?
+Dialogue: 0,0:02:22.75,0:02:24.81,Default,MAYOR,0000,0000,0000,,As you know,
+Dialogue: 0,0:02:24.81,0:02:29.60,Default,MAYOR,0000,0000,0000,,Toneriko was a quiet town that lived \Nwith the blessings of the World Tree.
+Dialogue: 0,0:02:30.08,0:02:32.03,Default,MAYOR,0000,0000,0000,,However, several months ago,
+Dialogue: 0,0:02:32.03,0:02:36.90,Default,MAYOR,0000,0000,0000,,some Other Worlders who came to see \Nthe World Tree began living here.
+Dialogue: 0,0:02:36.90,0:02:39.89,Default,MAYOR,0000,0000,0000,,Since they built that gambling hall,
+Dialogue: 0,0:02:39.89,0:02:44.61,Default,MAYOR,0000,0000,0000,,it has attracted all kinds of barbarous \NOther Worlders from all over the place,
+Dialogue: 0,0:02:44.61,0:02:49.77,Default,MAYOR,0000,0000,0000,,and they've taken our quiet lifestyle from us.
+Dialogue: 0,0:02:49.77,0:02:51.82,Default,ANNETTE,0000,0000,0000,,How deeply sinful.
+Dialogue: 0,0:02:51.82,0:02:53.70,Default,MAYOR,0000,0000,0000,,Take a look.
+Dialogue: 0,0:02:53.70,0:02:56.40,Default,ANNETTE,0000,0000,0000,,That's a leaf of the World Tree.
+Dialogue: 0,0:02:56.40,0:02:58.48,Default,ANNETTE,0000,0000,0000,,It seems lifeless.
+Dialogue: 0,0:02:58.79,0:03:04.32,Default,MAYOR,0000,0000,0000,,Since then, the World Tree has grown weaker \Nevery day, and it has begun to wilt.
+Dialogue: 0,0:03:04.32,0:03:09.24,Default,MAYOR,0000,0000,0000,,It must be a sign that the spirit of \Nthe World Tree is saddened by this.
+Dialogue: 0,0:03:09.50,0:03:10.69,Default,TAMA,0000,0000,0000,,No...
+Dialogue: 0,0:03:10.69,0:03:15.16,Default,MAYOR,0000,0000,0000,,Travelers, we are running out of time.
+Dialogue: 0,0:03:15.16,0:03:19.20,Default,MAYOR,0000,0000,0000,,Will you restore our town \Nto its original state?
+Dialogue: 0,0:03:19.42,0:03:22.13,Menu-7-words-white,SIGN,0000,0000,0000,,{\pos(178,235)}Accept the \Nmayor's quest? \N\NYes\N\NNo
+Dialogue: 0,0:03:20.47,0:03:25.77,Default-Top,SENSEI,0000,0000,0000,,More importantly, will you restore \Nthis jar to its original form?
+Dialogue: 0,0:03:22.14,0:03:25.73,Menu-7-words-white,SIGN,0000,0000,0000,,{\pos(178,210)}Yes\N\NNo\N\N{\bord4}More importantly,\Nwill you restore this\Njar to its original \Nform?
+Dialogue: 0,0:03:22.51,0:03:25.77,Generic,SIGN,0000,0000,0000,,{\fs9\fad(650,1)\3c&HD0D9EE&\3a&H00&\pos(395,234)}For Commercial Use\N{\fs12}Calmotin    Sedative
+Dialogue: 0,0:03:25.77,0:03:26.85,Default,NIR,0000,0000,0000,,Huh?!
+Dialogue: 0,0:03:26.85,0:03:29.78,Default,TAMA,0000,0000,0000,,What are you saying, Sensei?
+Dialogue: 0,0:03:29.78,0:03:31.57,Default,YAMADA,0000,0000,0000,,I overheard your conversation.
+Dialogue: 0,0:03:33.88,0:03:39.73,Default,YAMADA,0000,0000,0000,,If the World Tree is in danger, I will save it.
+Dialogue: 0,0:03:39.73,0:03:41.81,Default,ANNETTE,0000,0000,0000,,Er... Who are you?
+Dialogue: 0,0:03:41.81,0:03:44.66,Default,YAMADA,0000,0000,0000,,Pardon me. I am Yamada the Other Worlder.
+Dialogue: 0,0:03:44.66,0:03:46.46,Default,TAMA,0000,0000,0000,,Y-You're an Other Worlder?!
+Dialogue: 0,0:03:47.47,0:03:54.79,Default,YAMADA,0000,0000,0000,,I understand your distrust for \NOther Worlders, but I am different.
+Dialogue: 0,0:03:55.38,0:03:58.87,Default,YAMADA,0000,0000,0000,,I am someone who truly desires \Npeace for this world.
+Dialogue: 0,0:03:58.87,0:04:03.38,Default,YAMADA,0000,0000,0000,,As a fellow Other Worlder, \NI cannot ignore their wrongdoings.
+Dialogue: 0,0:04:04.71,0:04:09.42,Default,YAMADA,0000,0000,0000,,Sir, please allow me to handle this.
+Dialogue: 0,0:04:10.22,0:04:11.88,Default,MAYOR,0000,0000,0000,,You mean you'll do it?
+Dialogue: 0,0:04:11.88,0:04:14.83,Default,TAMA,0000,0000,0000,,Huh. I never knew some of them were like this.
+Dialogue: 0,0:04:14.83,0:04:16.95,Default,ANNETTE,0000,0000,0000,,That's a marvelous thought.
+Dialogue: 0,0:04:16.95,0:04:21.60,Default,ANNETTE,0000,0000,0000,,Let us assist Mr. Yamada and save \Nthe town together, Sensei.
+Dialogue: 0,0:04:22.90,0:04:24.28,Default,ANNETTE,0000,0000,0000,,Sensei?
+Dialogue: 0,0:04:29.73,0:04:31.32,Default,SENSEI,0000,0000,0000,,My steps are light.
+Dialogue: 0,0:04:31.80,0:04:33.34,Default,SENSEI,0000,0000,0000,,My breaths are deep.
+Dialogue: 0,0:04:33.82,0:04:36.28,Default,SENSEI,0000,0000,0000,,My back is straight.
+Dialogue: 0,0:04:36.76,0:04:40.22,Default,SENSEI,0000,0000,0000,,My mind and body are healthy.
+Dialogue: 0,0:04:40.82,0:04:43.27,Default,SENSEI,0000,0000,0000,,I must do something about this quickly.
+Dialogue: 0,0:04:51.55,0:04:55.47,Default,SENSEI,0000,0000,0000,,This hole stinks of immorality.
+Dialogue: 0,0:05:08.47,0:05:12.46,Default,SENSEI,0000,0000,0000,,What an unhealthy and corrupt place.
+Dialogue: 0,0:05:13.06,0:05:15.95,Default,SENSEI,0000,0000,0000,,This is exactly what I was looking for.
+Dialogue: 0,0:05:15.95,0:05:20.67,Default,SENSEI,0000,0000,0000,,Friends, would you share \Nsome of your smoke with me?
+Dialogue: 0,0:05:20.92,0:05:22.31,Default,SENSEI,0000,0000,0000,,Please.
+Dialogue: 0,0:05:26.14,0:05:27.48,Default,ESCHE,0000,0000,0000,,And who is this?
+Dialogue: 0,0:05:28.67,0:05:30.29,Default,ESCHE,0000,0000,0000,,I don't recognize you.
+Dialogue: 0,0:05:32.05,0:05:36.86,Default,ESCHE,0000,0000,0000,,Let me take you someplace \Nmore fun than this.
+Dialogue: 0,0:05:44.57,0:05:47.95,Default,ESCHE,0000,0000,0000,,Hey, uh... Don't you think you've had too much?
+Dialogue: 0,0:05:49.01,0:05:51.27,Default,SENSEI,0000,0000,0000,,I'm trying to drink myself to death.
+Dialogue: 0,0:05:51.27,0:05:54.41,Default,SENSEI,0000,0000,0000,,Living makes me so sad I can't bear it.
+Dialogue: 0,0:05:55.37,0:05:56.95,Default,ESCHE,0000,0000,0000,,What an interesting person.
+Dialogue: 0,0:05:58.05,0:06:00.99,Default,ESCHE,0000,0000,0000,,But what were you doing in that cave?
+Dialogue: 0,0:06:02.08,0:06:08.21,Default,ESCHE,0000,0000,0000,,That's where people who are addicted to \Nthe World Tree's pain-relieving leaves go.
+Dialogue: 0,0:06:08.59,0:06:11.43,Default,SENSEI,0000,0000,0000,,I lost something important to me.
+Dialogue: 0,0:06:11.95,0:06:18.64,Default,SENSEI,0000,0000,0000,,The thought of my mind and body becoming \Nhealthy keeps me up at night.
+Dialogue: 0,0:06:21.29,0:06:23.12,Default,ESCHE,0000,0000,0000,,What's your name?
+Dialogue: 0,0:06:23.86,0:06:26.58,Default,SENSEI,0000,0000,0000,,People call me Sensei.
+Dialogue: 0,0:06:26.95,0:06:28.53,Default,ESCHE,0000,0000,0000,,In that case, Sensei...
+Dialogue: 0,0:06:29.53,0:06:32.94,Default,ESCHE,0000,0000,0000,,I'll help you sleep comfortably.
+Dialogue: 0,0:06:35.09,0:06:37.75,Default,ESCHE,0000,0000,0000,,Despite how I seem, I'm a dancer.
+Dialogue: 0,0:06:38.82,0:06:41.58,Default,ESCHE,0000,0000,0000,,Take my word for it and watch.
+Dialogue: 0,0:06:42.05,0:06:44.76,Default,SENSEI,0000,0000,0000,,A dancer...
+Dialogue: 0,0:06:43.21,0:06:45.42,Menu-7-words-white,SIGN CROSSED OUT,0000,0000,0000,,{\an4\fad(500,1)\pos(88,211)\frz19\c&H000000&\1a&HD2&}The Dancing Girl of Izu\N by Yasunari Kawabata
+Dialogue: 0,0:06:46.23,0:06:49.61,Default,SENSEI,0000,0000,0000,,Is watching someone dance so great?
+Dialogue: 0,0:06:49.61,0:06:50.88,Default,ESCHE,0000,0000,0000,,Just watch.
+Dialogue: 0,0:07:17.45,0:07:18.87,Default,SENSEI,0000,0000,0000,,I see.
+Dialogue: 0,0:07:19.91,0:07:23.92,Default,SENSEI,0000,0000,0000,,What a pleasant night.
+Dialogue: 0,0:07:30.54,0:07:33.07,Default,ANNETTE,0000,0000,0000,,Sensei...
+Dialogue: 0,0:07:33.07,0:07:37.10,Default,ANNETTE,0000,0000,0000,,Where did you go?
+Dialogue: 0,0:07:37.10,0:07:38.44,Default,TAMA,0000,0000,0000,,Calm down.
+Dialogue: 0,0:07:38.44,0:07:40.25,Default,YAMADA,0000,0000,0000,,Is something wrong with her?
+Dialogue: 0,0:07:40.84,0:07:43.48,Default,NIR,0000,0000,0000,,Our friend has been missing since yesterday.
+Dialogue: 0,0:07:44.43,0:07:46.00,Default,ANNETTE,0000,0000,0000,,Sensei!
+Dialogue: 0,0:07:51.00,0:07:53.68,Default,ESCHE,0000,0000,0000,,We're here, Sensei.
+Dialogue: 0,0:07:53.68,0:07:55.67,Default,ANNETTE,0000,0000,0000,,Who are you?!
+Dialogue: 0,0:07:55.95,0:07:58.03,Default,TAMA,0000,0000,0000,,Now, now...
+Dialogue: 0,0:07:57.40,0:07:59.11,Default,MAYOR,0000,0000,0000,,What do you want, Esche?
+Dialogue: 0,0:07:59.57,0:08:02.13,Default,MAYOR,0000,0000,0000,,I thought I told you not to come here.
+Dialogue: 0,0:08:02.42,0:08:06.94,Default,ESCHE,0000,0000,0000,,I only came to drop this man off.
+Dialogue: 0,0:08:12.12,0:08:15.40,Default,ESCHE,0000,0000,0000,,See you later, Sensei. Sweet dreams.
+Dialogue: 0,0:08:16.63,0:08:19.70,Default,MAYOR,0000,0000,0000,,Another person ruined...
+Dialogue: 0,0:08:19.70,0:08:21.46,Default,TAMA,0000,0000,0000,,Who was that?
+Dialogue: 0,0:08:21.89,0:08:24.12,Default,MAYOR,0000,0000,0000,,Her name is Esche.
+Dialogue: 0,0:08:24.40,0:08:27.47,Default,MAYOR,0000,0000,0000,,They call her the Witch of Toneriko.
+Dialogue: 0,0:08:27.47,0:08:29.16,Default,NIR,0000,0000,0000,,A w-witch?
+Dialogue: 0,0:08:29.16,0:08:31.01,Default,YAMADA,0000,0000,0000,,Sounds ominous.
+Dialogue: 0,0:08:31.01,0:08:32.07,Default,MAYOR,0000,0000,0000,,Yes.
+Dialogue: 0,0:08:32.30,0:08:38.98,Default,MAYOR,0000,0000,0000,,When the fallen Other Worlders began \Nbuilding the gambling hall on the edge of town,
+Dialogue: 0,0:08:38.98,0:08:42.33,Default,MAYOR,0000,0000,0000,,we were powerless to stop them.
+Dialogue: 0,0:08:42.83,0:08:45.80,Default,MAYOR,0000,0000,0000,,But Esche was different.
+Dialogue: 0,0:08:46.10,0:08:48.77,Default,MAYOR,0000,0000,0000,,Only she gained the favor \Nof the fallen Other Worlders
+Dialogue: 0,0:08:48.77,0:08:53.05,Default,MAYOR,0000,0000,0000,,and opened a bar next to the gambling hall.
+Dialogue: 0,0:08:53.75,0:08:57.39,Default,YAMADA,0000,0000,0000,,So she's a resident who sided \Nwith the fallen Other Worlders.
+Dialogue: 0,0:08:57.64,0:09:02.47,Default,MAYOR,0000,0000,0000,,She was always a mysterious woman \Nwho lived on the edge of town.
+Dialogue: 0,0:09:02.78,0:09:05.04,Default,MAYOR,0000,0000,0000,,Her age and history are unknown.
+Dialogue: 0,0:09:05.04,0:09:09.68,Default,MAYOR,0000,0000,0000,,We left her alone because she was harmless, \Nbut she's a real trickster.
+Dialogue: 0,0:09:09.97,0:09:16.69,Default,MAYOR,0000,0000,0000,,Now she makes a fortune charming fallen \NOther Worlders with her liquor and dancing.
+Dialogue: 0,0:09:17.07,0:09:23.41,Default,MAYOR,0000,0000,0000,,At some point, the townsfolk began \Ncalling her the Traitorous Witch.
+Dialogue: 0,0:09:23.41,0:09:27.10,Default,YAMADA,0000,0000,0000,,So she sided with evil to make money.
+Dialogue: 0,0:09:27.10,0:09:32.75,Default,YAMADA,0000,0000,0000,,Like the fallen Other Worlders, that witch \Nwill have to face righteous judgment.
+Dialogue: 0,0:09:32.75,0:09:35.29,Default,MAYOR,0000,0000,0000,,Oh, how promising!
+Dialogue: 0,0:09:35.29,0:09:38.87,Default,MAYOR,0000,0000,0000,,You are a true hero.
+Dialogue: 0,0:09:38.87,0:09:42.43,Default,MAYOR,0000,0000,0000,,Please save our town.
+Dialogue: 0,0:09:44.40,0:09:48.29,Eyecatch-No,TITLE,0000,0000,0000,,{\fad(800,200)}No Longer Allowed in Another World
+Dialogue: 0,0:09:44.91,0:09:48.29,Eyecatch-small,SIGN,0000,0000,0000,,{\fad(700,200)\pos(350,239)}This Hole\NStinks of\NImmorality
+Dialogue: 0,0:09:48.29,0:09:49.12,Eyecatch-small,SIGN,0000,0000,0000,,{\fad(700,1)\c&HF4FF3F&\3c&HB87D26&\3a&H23&\pos(350,239)}This Hole\NStinks of\NImmorality
+Dialogue: 0,0:09:48.29,0:09:49.16,Eyecatch-No,TITLE,0000,0000,0000,,{\fad(600,1)\c&HF4FF3F&\3c&HB87D26&\3a&H23&}No Longer Allowed in Another World
+Dialogue: 0,0:09:49.12,0:09:49.16,Eyecatch-small,SIGN,0000,0000,0000,,{\c&HF4FF3F&\3c&HB87D26&\3a&H23&\pos(350,239)\clip(m 287 187 l 331 199 331 214 348 222 362 208 367 196 484 201 416 244 289 246)}This Hole\NStinks of\NImmorality
+Dialogue: 0,0:09:49.16,0:09:49.20,Eyecatch-No,TITLE,0000,0000,0000,,{\c&HF4FF3F&\3c&HB87D26&\3a&H23&\clip(m 107 17 l 512 17 438 82 107 74)}No Longer Allowed in Another World
+Dialogue: 0,0:09:49.16,0:09:49.20,Eyecatch-small,SIGN,0000,0000,0000,,{\c&HF4FF3F&\3c&HB87D26&\3a&H23&\pos(350,239)\clip(m 292 191 l 316 196 321 229 362 239 376 212 367 196 411 198 416 244 289 246)}This Hole\NStinks of\NImmorality
+Dialogue: 0,0:09:49.21,0:09:49.25,Eyecatch-No,TITLE,0000,0000,0000,,{\c&HF4FF3F&\3c&HB87D26&\3a&H23&\clip(m 107 17 l 471 18 438 82 412 82 365 24 306 29 287 78 107 74)}No Longer Allowed in Another World
+Dialogue: 0,0:09:49.25,0:09:49.33,Eyecatch-No,TITLE,0000,0000,0000,,{\c&HF4FF3F&\3c&HB87D26&\3a&H23&\clip(120,13,264,66)}No Longer Allowed in Another World
+Dialogue: 0,0:09:49.33,0:09:49.37,Eyecatch-No,TITLE,0000,0000,0000,,{\c&HF4FF3F&\3c&HB87D26&\3a&H23&\clip(102,5,222,72)}No Longer Allowed in Another World
+Dialogue: 0,0:09:51.77,0:09:53.74,Default,ANNETTE,0000,0000,0000,,Wait, Sensei!
+Dialogue: 0,0:09:53.74,0:09:55.34,Default,ANNETTE,0000,0000,0000,,Where are you going?
+Dialogue: 0,0:09:55.34,0:09:58.69,Default,ANNETTE,0000,0000,0000,,The battle against the Other \NWorlders is starting soon.
+Dialogue: 0,0:09:58.69,0:10:02.66,Default,SENSEI,0000,0000,0000,,I don't recall accepting such a dangerous job.
+Dialogue: 0,0:10:03.05,0:10:07.38,Default,SENSEI,0000,0000,0000,,What I need now is the peace \Ngranted by that bar.
+Dialogue: 0,0:10:07.38,0:10:08.49,Default,ANNETTE,0000,0000,0000,,Sensei!
+Dialogue: 0,0:10:08.49,0:10:09.40,Default,YAMADA,0000,0000,0000,,Don't waste your time.
+Dialogue: 0,0:10:09.85,0:10:13.08,Default,YAMADA,0000,0000,0000,,He's already been charmed by the witch.
+Dialogue: 0,0:10:13.08,0:10:14.35,Default,ANNETTE,0000,0000,0000,,But...
+Dialogue: 0,0:10:14.90,0:10:16.30,Default,YAMADA,0000,0000,0000,,Don't worry.
+Dialogue: 0,0:10:16.75,0:10:21.76,Default,YAMADA,0000,0000,0000,,If we destroy the evil dwelling in this \Ntown, I'm sure he will come to his senses.
+Dialogue: 0,0:10:23.31,0:10:25.44,Default,SENSEI,0000,0000,0000,,Thank you, Esche-kun.
+Dialogue: 0,0:10:25.44,0:10:31.74,Default,SENSEI,0000,0000,0000,,Because of you, I forgot about my \Npainful life last night and dreamed.
+Dialogue: 0,0:10:31.74,0:10:33.92,Default,ESCHE,0000,0000,0000,,Oh, Sensei.
+Dialogue: 0,0:10:34.67,0:10:37.95,Default,ESCHE,0000,0000,0000,,Even so, you shouldn't hang around here.
+Dialogue: 0,0:10:38.50,0:10:41.90,Default,ESCHE,0000,0000,0000,,Don't you know they call me a witch?
+Dialogue: 0,0:10:42.51,0:10:45.90,Default,ESCHE,0000,0000,0000,,Don't blame me if I ruin you.
+Dialogue: 0,0:10:46.38,0:10:49.62,Default,SENSEI,0000,0000,0000,,That's exactly what I want.
+Dialogue: 0,0:10:49.62,0:10:51.59,Default,ESCHE,0000,0000,0000,,My word. You're unbelievable.
+Dialogue: 0,0:10:52.53,0:10:58.96,Default,ESCHE,0000,0000,0000,,Then may the spirit of the World Tree grant \Nits protection to your painful life.
+Dialogue: 0,0:11:02.00,0:11:03.81,Default,SENSEI,0000,0000,0000,,The spirit of the World Tree?
+Dialogue: 0,0:11:03.81,0:11:07.15,Default,ESCHE,0000,0000,0000,,Don't you know? That's the legend around here.
+Dialogue: 0,0:11:07.92,0:11:10.70,Default,ESCHE,0000,0000,0000,,"When the spirit of the World Tree descends,
+Dialogue: 0,0:11:10.70,0:11:15.61,Default,ESCHE,0000,0000,0000,,the wishes of the weak and sick will \Nbe granted, and they will be saved."
+Dialogue: 0,0:11:16.26,0:11:18.93,Default,ESCHE,0000,0000,0000,,Why don't you try praying \Nto the World Tree, too?
+Dialogue: 0,0:11:20.39,0:11:24.78,Default,ESCHE,0000,0000,0000,,It may ease your pain a little.
+Dialogue: 0,0:11:28.41,0:11:33.37,Default,SENSEI,0000,0000,0000,,Aren't you the one who wants to be saved?
+Dialogue: 0,0:11:35.75,0:11:38.54,Default,SENSEI,0000,0000,0000,,It occurred to me when I saw you last night.
+Dialogue: 0,0:11:38.85,0:11:43.52,Default,SENSEI,0000,0000,0000,,Your dancing is beautiful, \Ndelicate, and above all...
+Dialogue: 0,0:11:44.43,0:11:46.28,Default,SENSEI,0000,0000,0000,,filled with sadness.
+Dialogue: 0,0:11:47.34,0:11:51.93,Default,ESCHE,0000,0000,0000,,I... I'm not...
+Dialogue: 0,0:11:52.24,0:11:54.89,Default,SABU,0000,0000,0000,,Esche, I need a drink!
+Dialogue: 0,0:11:54.89,0:11:56.58,Default,SABE,0000,0000,0000,,Bring me something to drink!
+Dialogue: 0,0:11:56.58,0:11:57.98,Default,ESCHE,0000,0000,0000,,Right away.
+Dialogue: 0,0:11:58.78,0:12:00.31,Default,ESCHE,0000,0000,0000,,Sensei, take your time.
+Dialogue: 0,0:12:01.85,0:12:03.98,Default,SABU,0000,0000,0000,,You scumbags.
+Dialogue: 0,0:12:03.98,0:12:08.48,Default,SABU,0000,0000,0000,,You blew the money you \Nowed us at the casino?
+Dialogue: 0,0:12:08.48,0:12:10.74,Default,KYOTARO,0000,0000,0000,,S-Sorry. I promise we'll pay you back.
+Dialogue: 0,0:12:10.74,0:12:12.80,Default,SABU,0000,0000,0000,,Your promises don't mean shit!
+Dialogue: 0,0:12:12.80,0:12:14.37,Default,SABU,0000,0000,0000,,If you don't pay us back today,
+Dialogue: 0,0:12:14.37,0:12:19.42,Default,SABU,0000,0000,0000,,I'll use my overpowered skill Ant Lion \Nto bury you in the deserts of Samstag!
+Dialogue: 0,0:12:19.42,0:12:23.47,Default,SABU,0000,0000,0000,,Now go sell a kidney or something \Nand get me that money!
+Dialogue: 0,0:12:22.88,0:12:25.92,Default-Top,KYOTARO,0000,0000,0000,,Y-Yes, sir!
+Dialogue: 0,0:12:25.92,0:12:28.92,Default,SABU,0000,0000,0000,,For cryin' out loud... Anyway, boss,
+Dialogue: 0,0:12:28.92,0:12:34.13,Default,SABU,0000,0000,0000,,our profits are way down since there \Nare fewer idiots like them around.
+Dialogue: 0,0:12:34.13,0:12:37.63,Default,SABU,0000,0000,0000,,Should we move the casino elsewhere?
+Dialogue: 0,0:12:37.63,0:12:40.14,Default,BOSS,0000,0000,0000,,No, it's too soon for that.
+Dialogue: 0,0:12:40.80,0:12:44.27,Default,BOSS,0000,0000,0000,,We'll draw in the people across the bridge.
+Dialogue: 0,0:12:44.66,0:12:49.00,Default,BOSS,0000,0000,0000,,We just have to show those carefree \Ndemis the joy of gambling
+Dialogue: 0,0:12:49.00,0:12:56.38,Default,BOSS,0000,0000,0000,,and how good it feels to smoke extra-strong \Nleaves from the World Tree.
+Dialogue: 0,0:12:57.54,0:13:02.18,Default,ESCHE,0000,0000,0000,,My, my, boss. That doesn't sound very nice.
+Dialogue: 0,0:13:02.79,0:13:05.61,Default,ESCHE,0000,0000,0000,,You promised only Other Worlders \Ncould play at the casino,
+Dialogue: 0,0:13:05.61,0:13:08.15,Default,ESCHE,0000,0000,0000,,and that you'd leave the townsfolk alone.
+Dialogue: 0,0:13:08.48,0:13:12.34,Default,BOSS,0000,0000,0000,,Sorry, but this is business, Esche.
+Dialogue: 0,0:13:12.71,0:13:16.82,Default,BOSS,0000,0000,0000,,Besides, with more customers, \Nyou'll make more money, too.
+Dialogue: 0,0:13:16.82,0:13:18.95,Default,ESCHE,0000,0000,0000,,I don't care about that.
+Dialogue: 0,0:13:18.95,0:13:24.81,Default,ESCHE,0000,0000,0000,,I paid you a ton in protection money so you \Nwouldn't touch the people across the bridge.
+Dialogue: 0,0:13:24.81,0:13:29.11,Default,BOSS,0000,0000,0000,,Hey, Sabu. Go kidnap a few folks and \Nhave them smoke some leaf as a test.
+Dialogue: 0,0:13:29.11,0:13:30.03,Default,SUB,0000,0000,0000,,Yes, boss.
+Dialogue: 0,0:13:30.03,0:13:31.25,Default,ESCHE,0000,0000,0000,,Please!
+Dialogue: 0,0:13:31.25,0:13:32.95,Default,ESCHE,0000,0000,0000,,Leave the townsfolk alone!
+Dialogue: 0,0:13:32.95,0:13:34.15,Default,SABU,0000,0000,0000,,Shut up!
+Dialogue: 0,0:13:39.09,0:13:41.30,Default,ESCHE,0000,0000,0000,,S-Sensei...
+Dialogue: 0,0:13:41.84,0:13:46.99,Default,SENSEI,0000,0000,0000,,In the world I come from, we don't \Ncall women like you witches.
+Dialogue: 0,0:13:49.19,0:13:51.17,Default,SENSEI,0000,0000,0000,,You are an angel.
+Dialogue: 0,0:13:55.85,0:13:57.09,Default,BOSS,0000,0000,0000,,What was that?
+Dialogue: 0,0:13:57.82,0:13:59.94,Default,SABU,0000,0000,0000,,What was that sound?
+Dialogue: 0,0:14:06.69,0:14:10.96,Default,SABU,0000,0000,0000,,Y-You brats! What do you think you're doing?!
+Dialogue: 0,0:14:10.96,0:14:14.14,Default,YAMADA,0000,0000,0000,,There you are, evil fallen Other Worlders...
+Dialogue: 0,0:14:14.14,0:14:17.84,Default,YAMADA,0000,0000,0000,,and the greedy witch who \Nchose to work with them.
+Dialogue: 0,0:14:18.09,0:14:21.73,Default,YAMADA,0000,0000,0000,,You've disrupted the quiet lives \Nof the innocent townsfolk.
+Dialogue: 0,0:14:22.32,0:14:24.80,Default,YAMADA,0000,0000,0000,,Now face your punishment.
+Dialogue: 0,0:14:24.80,0:14:27.93,Default,SABU,0000,0000,0000,,Who do you think you're \Ntalking to?! Get him!
+Dialogue: 0,0:14:28.27,0:14:29.42,Default,SENSEI,0000,0000,0000,,Good grief.
+Dialogue: 0,0:14:29.42,0:14:30.15,Default,SABU,0000,0000,0000,,Huh?
+Dialogue: 0,0:14:30.15,0:14:32.77,Default,SENSEI,0000,0000,0000,,I was having such pleasant dreams, too.
+Dialogue: 0,0:14:33.06,0:14:34.36,Default,SENSEI,0000,0000,0000,,You've ruined it.
+Dialogue: 0,0:14:34.36,0:14:35.22,Default,SABU,0000,0000,0000,,Eh?
+Dialogue: 0,0:14:35.49,0:14:36.74,Default,ESCHE,0000,0000,0000,,Sensei?
+Dialogue: 0,0:14:37.58,0:14:45.10,Default,SENSEI,0000,0000,0000,,I can't stand people like \Nyou who shout grand things.
+Dialogue: 0,0:14:45.75,0:14:47.23,Default,ANNETTE,0000,0000,0000,,Sensei...
+Dialogue: 0,0:14:47.60,0:14:50.48,Default,YAMADA,0000,0000,0000,,Sorry, but I don't have time for you.
+Dialogue: 0,0:14:50.48,0:14:56.21,Default,YAMADA,0000,0000,0000,,Unlike you, a disgrace to the rest of \Nus Other Worlders, I'm a busy man.
+Dialogue: 0,0:14:56.59,0:15:01.92,Default,YAMADA,0000,0000,0000,,You should come to your senses and \Nconsider what it is that you should do.
+Dialogue: 0,0:15:02.74,0:15:04.93,Default,SABU,0000,0000,0000,,Where do you think you're sitting?!
+Dialogue: 0,0:15:05.20,0:15:08.66,Default,SENSEI,0000,0000,0000,,Thank you for sharing your \Nopinion, Yamada-kun.
+Dialogue: 0,0:15:08.66,0:15:14.77,Default,SENSEI,0000,0000,0000,,But I've never once changed my \Nways because someone lectured me.
+Dialogue: 0,0:15:15.23,0:15:21.72,Default,SENSEI,0000,0000,0000,,I've also never once respected \Nsomeone for lecturing me.
+Dialogue: 0,0:15:22.15,0:15:23.64,Default,YAMADA,0000,0000,0000,,Good grief.
+Dialogue: 0,0:15:24.70,0:15:29.40,Default,YAMADA,0000,0000,0000,,Then I shall show you what \Nrighteous conduct looks like.
+Dialogue: 0,0:15:29.71,0:15:32.53,Default,BOSS,0000,0000,0000,,Sabu, shut him up.
+Dialogue: 0,0:15:32.53,0:15:33.40,Default,SABU,0000,0000,0000,,Yes, boss.
+Dialogue: 0,0:15:34.36,0:15:37.49,Default,SABU,0000,0000,0000,,Wrap him up and throw him in the river!
+Dialogue: 0,0:15:37.49,0:15:38.25,Default,HENCHMEN,0000,0000,0000,,Yes, boss!
+Dialogue: 0,0:15:40.74,0:15:43.03,Default,YAMADA,0000,0000,0000,,Justice Judgment.
+Dialogue: 0,0:15:43.72,0:15:45.26,Default,YAMADA,0000,0000,0000,,Be judged!
+Dialogue: 0,0:15:49.20,0:15:50.20,Default,TAMA,0000,0000,0000,,Wow.
+Dialogue: 0,0:15:50.20,0:15:52.29,Default,NIR,0000,0000,0000,,He's really strong.
+Dialogue: 0,0:15:53.19,0:15:55.82,Default,SABU,0000,0000,0000,,B-Boss, this isn't gonna work!
+Dialogue: 0,0:15:55.82,0:15:57.86,Default,BOSS,0000,0000,0000,,R-Retreat!
+Dialogue: 0,0:15:57.86,0:16:00.09,Default,SABU,0000,0000,0000,,You'll pay for this, idiot!
+Dialogue: 0,0:16:01.27,0:16:04.97,Default,YAMADA,0000,0000,0000,,Now, will you turn your blade against me, too?
+Dialogue: 0,0:16:07.06,0:16:10.58,Default,ESCHE,0000,0000,0000,,No. Thank you for saving the town.
+Dialogue: 0,0:16:10.85,0:16:13.20,Default,YAMADA,0000,0000,0000,,So you've finally come to your senses.
+Dialogue: 0,0:16:13.20,0:16:17.34,Default,YAMADA,0000,0000,0000,,If you've learned your lesson, \NI suggest you mend your ways.
+Dialogue: 0,0:16:17.34,0:16:18.70,Default,MAYOR,0000,0000,0000,,Lord Yamada.
+Dialogue: 0,0:16:19.03,0:16:22.01,Default,YAMADA,0000,0000,0000,,As promised, I've reclaimed your town.
+Dialogue: 0,0:16:22.01,0:16:24.33,Default,TOWNSFOLK A,0000,0000,0000,,Peace has returned to Toneriko!
+Dialogue: 0,0:16:24.33,0:16:25.99,Default,TOWNSFOLK B,0000,0000,0000,,You are the town's savior!
+Dialogue: 0,0:16:25.99,0:16:27.25,Default,TOWNSFOLK C,0000,0000,0000,,Thank you, hero!
+Dialogue: 0,0:16:27.25,0:16:29.06,Default,YAMADA,0000,0000,0000,,Please, that's enough.
+Dialogue: 0,0:16:31.00,0:16:32.05,Default,TOWNSFOLK A,0000,0000,0000,,The witch.
+Dialogue: 0,0:16:32.05,0:16:33.44,Default,TOWNSFOLK B,0000,0000,0000,,It's Esche the Witch.
+Dialogue: 0,0:16:33.89,0:16:35.19,Default,TOWNSFOLK A,0000,0000,0000,,The traitor.
+Dialogue: 0,0:16:35.19,0:16:37.30,Default,TOWNSFOLK E,0000,0000,0000,,Wasn't she working with \Nthe fallen Other Worlders?
+Dialogue: 0,0:16:38.83,0:16:41.81,Default,TOWNSFOLK D,0000,0000,0000,,How much did she make off of nightlife?
+Dialogue: 0,0:16:42.76,0:16:44.76,Default,YAMADA,0000,0000,0000,,Now hold on, good people.
+Dialogue: 0,0:16:44.76,0:16:47.73,Default,YAMADA,0000,0000,0000,,She regrets her actions. No further—
+Dialogue: 0,0:16:48.18,0:16:49.91,Default,TOWNSFOLK F,0000,0000,0000,,Drive off the witch!
+Dialogue: 0,0:16:49.91,0:16:51.99,Default,TOWNSFOLK D,0000,0000,0000,,You should be ashamed of yourself, traitor!
+Dialogue: 0,0:16:51.99,0:16:53.96,Default,TOWNSFOLK G,0000,0000,0000,,Leave this town!
+Dialogue: 0,0:16:55.90,0:16:57.37,Default,YAMADA,0000,0000,0000,,Good people...
+Dialogue: 0,0:17:00.05,0:17:03.94,Default,SENSEI,0000,0000,0000,,Good grief. All worlds are the same.
+Dialogue: 0,0:17:04.67,0:17:08.63,Default,SENSEI,0000,0000,0000,,All people are worthless scum.
+Dialogue: 0,0:17:08.63,0:17:10.47,Default,ESCHE,0000,0000,0000,,S-Sensei...
+Dialogue: 0,0:17:11.42,0:17:12.70,Default,TOWNSFOLK B,0000,0000,0000,,Wh-Who are you?
+Dialogue: 0,0:17:12.99,0:17:19.22,Default,SENSEI,0000,0000,0000,,Is that how you treat the one who fought \Nall by herself to protect this town?
+Dialogue: 0,0:17:19.22,0:17:20.75,Default,TOWNSFOLK G,0000,0000,0000,,What did you say?!
+Dialogue: 0,0:17:20.75,0:17:22.68,Default,TOWNSFOLK D,0000,0000,0000,,You're siding with the witch?!
+Dialogue: 0,0:17:23.24,0:17:27.40,Default,SENSEI,0000,0000,0000,,Every night, she buttered \Nup those thugs at her bar
+Dialogue: 0,0:17:27.86,0:17:32.81,Default,SENSEI,0000,0000,0000,,and kept them in check so no harm \Nwould come to you townsfolk.
+Dialogue: 0,0:17:33.29,0:17:40.92,Default,SENSEI,0000,0000,0000,,Without her, they would've invaded this \Ntown long before now and tyrannized you.
+Dialogue: 0,0:17:41.68,0:17:46.46,Default,SENSEI,0000,0000,0000,,If this town has a savior, it's Esche-kun.
+Dialogue: 0,0:17:47.05,0:17:52.35,Default,SENSEI,0000,0000,0000,,It's you who throw rocks at \Nher who should be ashamed.
+Dialogue: 0,0:17:52.35,0:17:55.67,Default,TOWNSFOLK G,0000,0000,0000,,Sh-Shut up! We won't be fooled by your story!
+Dialogue: 0,0:17:55.67,0:17:58.74,Default,TOWNSFOLK E,0000,0000,0000,,They're the lies of a man \Ncharmed by the witch!
+Dialogue: 0,0:17:59.14,0:18:00.15,Default,ESCHE,0000,0000,0000,,Sensei...
+Dialogue: 0,0:18:00.77,0:18:02.12,Default,ESCHE,0000,0000,0000,,It's fine.
+Dialogue: 0,0:18:02.12,0:18:03.33,Default,SENSEI,0000,0000,0000,,Esche-kun...
+Dialogue: 0,0:18:04.71,0:18:05.92,Default,TOWNSFOLK A,0000,0000,0000,,Leave!
+Dialogue: 0,0:18:05.92,0:18:06.68,Default,TOWNSFOLK G,0000,0000,0000,,Leave this town!
+Dialogue: 0,0:18:06.68,0:18:08.13,Default-Top,TOWNSFOLK,0000,0000,0000,,You miser!
+Dialogue: 0,0:18:06.68,0:18:09.94,Default,ESCHE,0000,0000,0000,,Sorry for all the trouble I caused.
+Dialogue: 0,0:18:08.83,0:18:09.94,Default-Top,TOWNSFOLK,0000,0000,0000,,Damn witch!
+Dialogue: 0,0:18:09.94,0:18:11.28,Default-Top,TOWNSFOLK,0000,0000,0000,,Go on, beat it!
+Dialogue: 0,0:18:15.35,0:18:18.12,Default,TOWNSFOLK D,0000,0000,0000,,We did it! The evil witch is gone!
+Dialogue: 0,0:18:18.12,0:18:19.45,Default,TOWNSFOLK F,0000,0000,0000,,True peace has arrived!
+Dialogue: 0,0:18:19.45,0:18:21.25,Default,TOWNSFOLK,0000,0000,0000,,Tonight, we celebrate!
+Dialogue: 0,0:18:29.02,0:18:31.37,Default,YAMADA,0000,0000,0000,,Did you know this would happen?
+Dialogue: 0,0:18:36.23,0:18:40.59,Default,SENSEI,0000,0000,0000,,The line between righteousness \Nand evil is a hazy thing.
+Dialogue: 0,0:18:41.24,0:18:48.78,Default,SENSEI,0000,0000,0000,,Yet many wish for a clear distinction and \Nnever doubt that they themselves are good.
+Dialogue: 0,0:18:49.54,0:18:52.45,Default,SENSEI,0000,0000,0000,,When shouted at by such people,
+Dialogue: 0,0:18:52.45,0:18:58.50,Default,SENSEI,0000,0000,0000,,the delicate and beautiful true \Nlove for another is erased.
+Dialogue: 0,0:18:59.48,0:19:02.00,Default,YAMADA,0000,0000,0000,,A-Are you saying I was wrong?
+Dialogue: 0,0:19:02.00,0:19:07.69,Default,SENSEI,0000,0000,0000,,Who knows? One thing is clear.
+Dialogue: 0,0:19:08.21,0:19:12.54,Default,SENSEI,0000,0000,0000,,This town willingly let \Ngo of its own protector.
+Dialogue: 0,0:19:14.56,0:19:15.78,Default,ANNETTE,0000,0000,0000,,Sensei!
+Dialogue: 0,0:19:15.78,0:19:18.01,Default,TAMA,0000,0000,0000,,Don't leave us behind!
+Dialogue: 0,0:19:18.01,0:19:19.24,Default,ALL,0000,0000,0000,,Sensei!
+Dialogue: 0,0:19:19.24,0:19:20.68,Default,ALL,0000,0000,0000,,Wait for us!
+Dialogue: 0,0:19:20.68,0:19:22.95,Default,MAYOR,0000,0000,0000,,Do you have a moment, Lord Yamada?
+Dialogue: 0,0:19:23.69,0:19:28.34,Default,MAYOR,0000,0000,0000,,After seeing your strength, \NI have another request.
+Dialogue: 0,0:19:28.61,0:19:35.03,Default,MAYOR,0000,0000,0000,,Those fallen Other Worlders made a fortune \Nselling the leaves of the World Tree.
+Dialogue: 0,0:19:35.03,0:19:36.48,Default,YAMADA,0000,0000,0000,,They were doing that?
+Dialogue: 0,0:19:37.17,0:19:44.45,Default,MAYOR,0000,0000,0000,,So we've decided to continue that \Npractice and sell them ourselves.
+Dialogue: 0,0:19:44.45,0:19:45.29,Default,YAMADA,0000,0000,0000,,What?
+Dialogue: 0,0:19:45.65,0:19:48.25,Default,MAYOR,0000,0000,0000,,The evildoers are gone.
+Dialogue: 0,0:19:48.25,0:19:53.37,Default,MAYOR,0000,0000,0000,,The World Tree will be revived and \Ngrant us even more blessings.
+Dialogue: 0,0:19:54.78,0:19:56.45,Default,MAYOR,0000,0000,0000,,So...
+Dialogue: 0,0:19:57.33,0:20:01.30,Default,MAYOR,0000,0000,0000,,We'd like you to become \Nthis town's bodyguard.
+Dialogue: 0,0:20:01.71,0:20:05.10,Default,MAYOR,0000,0000,0000,,Should those evil fallen Other Worlders
+Dialogue: 0,0:20:05.10,0:20:08.51,Default,MAYOR,0000,0000,0000,,or the nasty witch return to \Ninterfere with our business,
+Dialogue: 0,0:20:08.51,0:20:12.39,Default,MAYOR,0000,0000,0000,,we'd like you to carry out \Njustice against them again.
+Dialogue: 0,0:20:13.19,0:20:17.76,Default,MAYOR,0000,0000,0000,,As for your payment, how does \N10% of the profits sound?
+Dialogue: 0,0:20:22.18,0:20:26.86,Flashback,SENSEI,0000,0000,0000,,The line between righteousness \Nand evil is a hazy thing.
+Dialogue: 0,0:20:27.92,0:20:31.63,Default,YAMADA,0000,0000,0000,,What have I done?
+Dialogue: 0,0:20:36.04,0:20:39.26,Default,TAMA,0000,0000,0000,,That ending left me with \Na bad taste in my mouth.
+Dialogue: 0,0:20:39.60,0:20:42.64,Default,ANNETTE,0000,0000,0000,,You saw the whole picture, didn't you?
+Dialogue: 0,0:20:42.64,0:20:44.60,Default,SENSEI,0000,0000,0000,,I wouldn't say that.
+Dialogue: 0,0:20:45.02,0:20:49.31,Default,SENSEI,0000,0000,0000,,Despite what I said to Yamada-kun, \NI'm no different.
+Dialogue: 0,0:20:49.97,0:20:52.98,Default,SENSEI,0000,0000,0000,,After all, I failed to save her.
+Dialogue: 0,0:20:53.81,0:20:55.12,Default,ANNETTE,0000,0000,0000,,Sensei...
+Dialogue: 0,0:21:04.36,0:21:06.01,Default,NIR,0000,0000,0000,,H-Hey...
+Dialogue: 0,0:21:07.20,0:21:08.59,Default,NIR,0000,0000,0000,,Look.
+Dialogue: 0,0:21:23.11,0:21:25.04,Default,TOWNSFOLK,0000,0000,0000,,The World Tree!
+Dialogue: 0,0:21:25.04,0:21:27.36,Default,MAYOR,0000,0000,0000,,Wha... What...
+Dialogue: 0,0:21:28.40,0:21:30.95,Default,MAYOR,0000,0000,0000,,What?!
+Dialogue: 0,0:21:32.29,0:21:35.94,Default,NIR,0000,0000,0000,,It can't be... The World Tree dried up...
+Dialogue: 0,0:21:48.88,0:21:50.07,Default,SENSEI,0000,0000,0000,,Esche-kun...
+Dialogue: 0,0:21:51.51,0:21:56.97,Default,ESCHE,0000,0000,0000,,Thank you for understanding me, Sensei.
+Dialogue: 0,0:21:57.45,0:22:05.34,Default,ESCHE,0000,0000,0000,,May you find some peace in your life.
+Dialogue: 0,0:22:27.20,0:22:30.40,Flashback,ESCHE,0000,0000,0000,,"When the spirit of the World Tree descends,
+Dialogue: 0,0:22:30.40,0:22:35.66,Flashback,ESCHE,0000,0000,0000,,the wishes of the weak and sick will \Nbe granted, and they will be saved."
+Dialogue: 0,0:22:37.59,0:22:40.43,Default,SENSEI,0000,0000,0000,,I see. So you were...
+Dialogue: 0,0:22:53.64,0:23:01.90,Menu-7-BOX,SIGN,0000,0000,0000,,{\fad(900,1000)\pos(64,194)\bord0\p1}m 0 0 l 226 0 226 24 0 24
+Dialogue: 1,0:22:53.64,0:23:01.90,Menu-7-words-white,SIGN,0000,0000,0000,,{\fad(900,1)\pos(70,198)}Sensei has acquired infinite Calmotin.
+
+ 
